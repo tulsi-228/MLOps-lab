@@ -1,0 +1,5 @@
+outs:
+- md5: 456595e979b75545b4fe2b752c874c44
+  size: 1204205
+  hash: md5
+  path: HeatShield_Ahmedabad_2025.csv
